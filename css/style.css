@@ -1,0 +1,14 @@
+.div1{
+    border: 1 solid black;
+    background: lightgray;
+    width: 40%;
+    height: 30%;
+}
+#p1{
+    font-size: 2rem;
+    color: blue;
+}
+#p2{
+    font-size: 2rem;
+    color: red;
+}
